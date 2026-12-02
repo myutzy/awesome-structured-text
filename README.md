@@ -37,6 +37,7 @@ Structured Text (ST) is a high-level, Pascal-like programming language defined i
 - [RuSTy](https://github.com/PLC-lang/rusty) - Structured Text compiler written in Rust with LLVM backend
 ### Libraries
 
+- [fit2st](https://github.com/yunusemrejr/fit2st) - Trains a small model from a CSV and writes it as readable IEC 61131-3 Structured Text, plus C99, with a range flag and test vectors
 - [OSCAT](https://store.codesys.com/en/oscat-basic.html) - Open-source function block library with building automation, network, and math blocks
 - [structured-text-utilities](https://github.com/WengerAG/structured-text-utilities) - Utility functions for arrays, numbers, strings, and date/time operations
 - [TcOpen](https://github.com/TcOpenGroup/TcOpen) - Application framework for TwinCAT 3 industrial automation
