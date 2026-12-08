@@ -8,7 +8,7 @@
 
 **IEC 61131-3 environments it has been used with:**
 
-**Evidence of use (stars, downloads, users, forum discussion):**
+**Track record (evidence that others use it, or the gap it fills that nothing else on the list covers):**
 
 **Are you the author or affiliated with it?**
 
