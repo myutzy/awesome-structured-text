@@ -10,7 +10,7 @@ This is a curated list, not a directory. Every entry should be something a Struc
 - **It has been public for at least 30 days.** Count from its first public release, or from when it was open-sourced, whichever is later.
 - **It works with real tools.** Software that generates, transforms, checks or runs ST must have been used with at least one real IEC 61131-3 environment, such as CODESYS, TwinCAT, TIA Portal or OpenPLC. Say which one in your pull request.
 - **It has a track record.** It's widely used in the field, or you can show that others use it: for example, stars or forks from people other than the author, package downloads, mentions in forums or articles, or companies or projects that depend on it. A resource with little adoption may still be accepted if it fills a gap nothing else on the list covers. Say which applies in your pull request.
-- **It's maintained.** Software should show activity in the past 12 months, or be complete and stable. Entries that stop working or are abandoned may be removed.
+- **It's maintained.** Software should show activity in the past 12 months, or be complete and stable. If you find an entry that no longer works or has been abandoned, a pull request removing it is welcome.
 
 Commercial and closed-source tools are welcome when they meet the same bar. Vendor IDEs qualify because they're the standard toolchain for their controllers; smaller commercial products need the same evidence of use as any other submission.
 
