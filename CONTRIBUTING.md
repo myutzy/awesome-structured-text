@@ -22,13 +22,13 @@ Meeting these criteria doesn't guarantee inclusion; the maintainers make the fin
 
 - **Development Platforms** - The main IDE or toolchain for a family of controllers or a PLC runtime. Tools that run on top of another platform belong in a different category, usually Extensions or Testing.
 - **Testing** - Unit-testing frameworks and other tools for testing ST code.
-- **Compilers & Parsers** - Compilers, parsers, grammars and static analysis tools.
+- **Compilers & Parsers** - Compilers, parsers and static analysis tools.
 - **Libraries** - Reusable function blocks and frameworks that you add to a PLC project.
-- **Extensions** - Editor support, formatters, IDE add-ons and integrations with other tools.
+- **Extensions** - Editor support (including syntax grammars), formatters, IDE add-ons and integrations with other tools.
 - **DevOps** - Build automation, package management and CI for PLC projects.
-- **Resources** - Standards, other lists, videos, articles, books, courses and communities.
+- **Resources** - Learning and reference material. Put each entry in the matching subsection: Standards, Lists, Videos, Articles, Books, Courses or Community.
 
-If nothing fits, say so in your pull request and suggest a category. New categories are welcome, but they're usually added once there are several resources that meet the criteria above to fill them.
+If nothing fits, say so in your pull request and suggest a category. New categories are welcome, but they're usually added once there are several resources that meet the criteria above to fill them. Improvements to the existing categorization, such as moving a misfiled entry, are welcome too.
 
 ## Adding to this list
 
@@ -36,7 +36,7 @@ Please ensure your pull request adheres to the following guidelines:
 
 - Search previous suggestions before making a new one, as yours may be a duplicate.
 - Make an individual pull request for each suggestion.
-- Use [title-casing](https://capitalizemytitle.com/) (AP style).
+- Use [title-casing](https://capitalizemytitle.com/) (AP style) for resource names, but keep a project's own spelling of its name, such as `blark` or `vscode-st`.
 - Use the following format: `[Resource Name](link) - Description`
 - Keep the description to one line that says what the resource does for ST work. Start it with a capital letter, don't end it with a period, and leave out marketing language.
 - Link additions should be added to the relevant category in alphabetical order.
